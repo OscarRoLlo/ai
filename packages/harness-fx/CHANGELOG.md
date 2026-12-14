@@ -1,5 +1,16 @@
 # @ai-sdk/harness-fx
 
+## 1.0.127
+
+### Patch Changes
+
+- Updated dependencies [0aa9b3f]
+- Updated dependencies [d3943ba]
+  - @ai-sdk/provider@4.0.41
+  - @ai-sdk/mcp@2.0.116
+  - @ai-sdk/harness@1.0.210
+  - @ai-sdk/provider-utils@5.0.93
+
 ## 1.0.126
 
 ### Patch Changes
